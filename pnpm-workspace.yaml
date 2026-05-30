@@ -1,2 +1,7 @@
 packages:
   - "apps/*"
+allowBuilds:
+  '@nestjs/core': false
+  '@scarf/scarf': false
+  bcrypt: false
+  unrs-resolver: false
